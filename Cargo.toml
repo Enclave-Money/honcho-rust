@@ -12,7 +12,7 @@ edition = "2021"
 license = "AGPL-3.0-only"
 authors = ["Honcho Rust contributors"]
 description = "Rust rewrite of Plastic Labs Honcho — memory infrastructure for stateful agents"
-repository = "https://github.com/plastic-labs/honcho"
+repository = "https://github.com/Enclave-Money/honcho-rust"
 
 [workspace.dependencies]
 anyhow = "1"
