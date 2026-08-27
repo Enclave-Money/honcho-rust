@@ -1,0 +1,35 @@
+[package]
+name = "honcho-server"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Honcho HTTP API server (Axum)"
+
+[dependencies]
+anyhow.workspace = true
+axum.workspace = true
+chrono.workspace = true
+honcho-core.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+thiserror.workspace = true
+tokio.workspace = true
+tower-http.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+uuid.workspace = true
+reqwest.workspace = true
+futures-util.workspace = true
+bytes.workspace = true
+base64 = "0.22"
+ring = "0.17"
+regex.workspace = true
+pdf-extract = "0.7"
+time.workspace = true
+
+[dev-dependencies]
+honcho.workspace = true
+reqwest.workspace = true
+futures-util.workspace = true
+bytes.workspace = true
+tempfile.workspace = true

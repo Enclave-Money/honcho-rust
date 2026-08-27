@@ -1,0 +1,46 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/honcho-core",
+    "crates/honcho-server",
+    "crates/honcho",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "AGPL-3.0-only"
+authors = ["Honcho Rust contributors"]
+description = "Rust rewrite of Plastic Labs Honcho — memory infrastructure for stateful agents"
+repository = "https://github.com/plastic-labs/honcho"
+
+[workspace.dependencies]
+anyhow = "1"
+axum = { version = "0.8", features = ["multipart"] }
+chrono = { version = "=0.4.40", features = ["serde"] }
+time = { version = "=0.3.36", features = ["formatting", "parsing"] }
+futures-util = "0.3"
+regex = "1"
+reqwest = { version = "=0.12.12", default-features = false, features = ["json", "multipart", "rustls-tls", "stream"] }
+sqlx = { version = "0.8", default-features = false, features = ["runtime-tokio", "tls-rustls-ring", "postgres"] }
+rusqlite = { version = "0.32", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "1", features = ["preserve_order"] }
+thiserror = "2"
+tokio = { version = "1", features = ["full"] }
+tower-http = { version = "0.6", features = ["cors", "trace"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+uuid = { version = "1", features = ["v4", "serde"] }
+nanoid = "0.4"
+tiktoken-rs = "0.6"
+tempfile = "3"
+http-body-util = "0.1"
+bytes = "1"
+mime = "0.3"
+idna = "=1.0.3"
+idna_adapter = "=1.2.0"
+url = "=2.5.4"
+honcho-core = { path = "crates/honcho-core" }
+honcho = { path = "crates/honcho" }
+honcho-server = { path = "crates/honcho-server" }
